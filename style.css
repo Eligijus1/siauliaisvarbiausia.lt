@@ -170,7 +170,7 @@ section { padding: 72px 0; }
 
 /* Kandidatas į merus */
 .mayor { background: var(--cream); }
-.mayor-in { display: flex; align-items: center; gap: 40px; }
+.mayor-in { display: flex; align-items: flex-start; gap: 48px; }
 .mayor-photo { flex: none; position: relative; }
 .mayor-photo::before {
   content: ""; position: absolute; inset: 14px -14px -14px 14px;
@@ -179,12 +179,16 @@ section { padding: 72px 0; }
 .mayor-photo img { position: relative; z-index: 1; width: 220px; border: 6px solid #fff; }
 .mayor h2 { font-size: clamp(40px, 6vw, 64px); font-weight: 900; font-stretch: 80%; line-height: 1; color: var(--navy); margin: 6px 0; }
 .mayor-role { font-weight: 800; color: var(--blue); margin-bottom: 12px; }
-.mayor-text p:last-child { max-width: 52ch; }
+.mayor-text > p { max-width: 60ch; }
+.mayor-bio { list-style: none; padding: 0; margin-top: 18px; display: grid; gap: 10px; max-width: 68ch; }
+.mayor-bio li { padding-left: 16px; border-left: 4px solid var(--teal); }
+.mayor-bio b { color: var(--navy); }
+.mayor-quote { margin-top: 20px; padding-left: 16px; border-left: 6px solid var(--yellow); font-size: 22px; font-weight: 700; line-height: 1.3; color: var(--navy); max-width: 40ch; }
 
 /* Komanda */
 .team { background: #fff; }
 .people { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 24px; align-items: start; }
-.person img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--grey); border-bottom: 5px solid var(--teal); }
+.person img { width: 100%; max-width: 170px; aspect-ratio: 1; object-fit: cover; background: var(--grey); border-bottom: 5px solid var(--teal); }
 .person-name { font-weight: 800; font-size: 20px; line-height: 1.2; margin-top: 12px; color: var(--navy); }
 .person-role { font-size: 15px; color: var(--muted); }
 .person-nofoto img { object-fit: contain; padding: 22%; }
@@ -234,6 +238,7 @@ section { padding: 72px 0; }
   .mayor-in { flex-direction: column; align-items: flex-start; gap: 32px; }
   .mayor-photo img { width: 180px; }
   .people { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; }
+  .person img { max-width: 130px; }
   .person-name { font-size: 17px; }
   .person-role { font-size: 14px; }
   .person-more { font-size: 15px; }
