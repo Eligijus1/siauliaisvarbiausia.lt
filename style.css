@@ -191,7 +191,7 @@ section { padding: 72px 0; }
 .person img { width: 100%; max-width: 170px; aspect-ratio: 1; object-fit: cover; background: var(--grey); border-bottom: 5px solid var(--teal); }
 .person-name { font-weight: 800; font-size: 20px; line-height: 1.2; margin-top: 12px; color: var(--navy); }
 .person-role { font-size: 15px; color: var(--muted); }
-.person-nofoto img { object-fit: contain; padding: 22%; }
+.person-nofoto img { object-fit: contain; padding: 34px; }
 .person-more { margin-top: 10px; font-size: 16px; line-height: 1.45; }
 .person-more summary {
   cursor: pointer; display: inline-block;
@@ -316,7 +316,7 @@ section { padding: 72px 0; }
 }
 .wp-hero .s2 { bottom: -95px; right: 6%; }
 @media (max-width: 640px) {
-  nav a[href="../#merui"] { display: none; }
+  nav a[href$="../#merui"] { display: none; }
   .wp-hero .s2 { display: none; }
   .wp-title { gap: 12px; }
 }
@@ -333,3 +333,35 @@ section { padding: 72px 0; }
 .share { display: flex; align-items: center; gap: 10px; }
 .share .ico { flex: none; width: 20px; height: 20px; }
 @media (max-width: 900px) { .share-copy { grid-column: 1 / -1; } }
+
+/* Kandidatų numeriai, dalijimasis, atskiri puslapiai (2026-12-26) */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.person { position: relative; }
+.person-no {
+  position: absolute; top: 0; left: 0; min-width: 40px; height: 40px; padding: 0 8px;
+  display: grid; place-items: center; background: var(--yellow); color: var(--navy);
+  font-weight: 900; font-size: 20px; font-stretch: 85%; line-height: 1;
+}
+.person-share { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(24,44,89,.15); }
+.person-share .person-share-h { margin: 0 0 8px; font-size: 14px; font-weight: 800; color: var(--navy); }
+.share-minis { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.share-mini { width: 42px; height: 42px; padding: 0; justify-content: center; }
+.share[hidden] { display: none; }
+.share-ok { font-size: 14px; font-weight: 700; color: var(--navy); }
+.share-ok:empty { display: none; }
+.person-page { display: inline-block; margin-top: 10px; font-size: 15px; font-weight: 800; }
+.mayor .person-share { max-width: 68ch; }
+
+.cand-hero { display: flex; align-items: center; gap: 36px; }
+.cand-photo { flex: none; width: 220px; aspect-ratio: 1; object-fit: cover; border: 6px solid #fff; box-shadow: 12px 12px 0 var(--yellow); }
+.cand-title { margin: 8px 0 12px; max-width: none; }
+.cand-role { font-size: 20px; font-weight: 600; max-width: 40ch; }
+.cand-no { display: inline-block; margin-top: 18px; padding: 6px 14px; background: var(--yellow); color: var(--navy); font-weight: 900; text-transform: uppercase; }
+.cand-main { display: grid; gap: 22px; }
+.cand-quote { padding-left: 18px; border-left: 6px solid var(--yellow); font-size: 21px; font-weight: 600; line-height: 1.4; color: var(--navy); max-width: 56ch; }
+@media (max-width: 640px) {
+  .person-no { min-width: 34px; height: 34px; font-size: 17px; }
+  .cand-hero { flex-direction: column; align-items: flex-start; gap: 28px; }
+  .cand-photo { width: 170px; }
+  .cand-role { font-size: 18px; }
+}
