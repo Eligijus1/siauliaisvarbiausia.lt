@@ -364,3 +364,57 @@ section { padding: 72px 0; }
   .cand-role { font-size: 18px; }
 }
 .mayor h2 .person-no { font-size: .42em; vertical-align: .5em; }
+
+/* Programa: penkios sritys (2026-12-30, programos_puslapis.py) */
+.sec-h-ilga { max-width: 24ch; }
+.sritys { list-style: none; display: grid; gap: 20px; }
+.sritis { background: #fff; border-bottom: 4px solid var(--blue); }
+.sritis:nth-child(3n+2) { border-bottom-color: var(--teal); }
+.sritis:nth-child(3n) { border-bottom-color: var(--yellow); }
+.sritis details { scroll-margin-top: 8px; }
+.sritis > details > summary {
+  list-style: none; cursor: pointer; display: grid; grid-template-columns: 300px minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto; column-gap: 28px;
+}
+.sritis > details > summary::-webkit-details-marker { display: none; }
+.ilius { display: block; width: 100%; height: auto; }
+.sritis summary .ilius { grid-row: 1 / 4; align-self: start; }
+.sritis-h { display: flex; align-items: center; gap: 14px; padding: 22px 24px 0 0; }
+.sritis h3 { font-size: clamp(23px, 3vw, 32px); line-height: 1.1; font-weight: 900; font-stretch: 85%; color: var(--navy); }
+.sritis-d { color: var(--muted); padding: 10px 24px 0 0; max-width: 62ch; }
+.sritis-m { font-weight: 800; color: var(--blue); padding: 10px 24px 18px 0; }
+.sritis-m::before { content: "Skaityti ↓"; border-bottom: 2px solid var(--teal); }
+.sritis > details[open] > summary .sritis-m::before { content: "Suskleisti ↑"; }
+.sritis > details > summary:hover h3 { color: var(--blue); }
+.sritis-b { padding: 10px 28px 28px; border-top: 1px solid rgba(24,44,89,.14); }
+.sritis-b h4 { font-size: 24px; font-weight: 900; font-stretch: 85%; line-height: 1.15; color: var(--navy); margin: 30px 0 4px; }
+.sritis-b > h4:first-child { margin-top: 18px; }
+.sritis-b .work-link { display: inline-block; margin-top: 22px; }
+.blokas { border-bottom: 1px solid rgba(24,44,89,.2); }
+.blokas > summary { cursor: pointer; font-weight: 800; font-size: 19px; color: var(--navy); padding: 14px 0; }
+.blokas > summary::marker { color: var(--teal); }
+.blokas > summary:hover { color: var(--blue); }
+.blokas > div { padding: 0 0 20px; display: grid; gap: 12px; max-width: 70ch; }
+.darbai { list-style: none; display: grid; gap: 16px; }
+.darbai > li { border-left: 5px solid var(--teal); padding-left: 18px; display: grid; gap: 6px; }
+.darbas-t { font-weight: 800; font-size: 1.1em; line-height: 1.25; color: var(--navy); }
+.kada-eil { justify-self: start; background: var(--yellow); color: var(--navy); padding: 4px 12px; font-size: .94em; }
+.po-sriciu { margin-top: 32px; display: grid; gap: 12px; max-width: 68ch; }
+.izanga { max-width: 72ch; }
+.kvietimas p { max-width: 62ch; margin-top: 18px; }
+.kvietimas blockquote { margin-top: 0; }
+.kvietimas .kvietimas-b { font-weight: 800; font-size: 1.15em; }
+.wp-hero-in .ilius { max-width: 420px; border: 6px solid #fff; }
+.wp-dalis { font-size: clamp(26px, 3.4vw, 36px); font-weight: 900; font-stretch: 82%; line-height: 1.08; color: var(--blue); margin: 52px 0 0; }
+.wp-dalis:first-child { margin-top: 0; }
+.wp-main > p + p, .wp-main > .darbai + .gale { margin-top: 14px; }
+.wp-main .darbai { max-width: 66ch; }
+.wp-main > .wp-h:first-child { margin-top: 0; }
+@media (max-width: 760px) {
+  .sritis > details > summary { grid-template-columns: 1fr; }
+  .sritis summary .ilius { grid-row: auto; }
+  .sritis-h { padding: 16px 18px 0; }
+  .sritis-d { padding: 8px 18px 0; }
+  .sritis-m { padding: 8px 18px 16px; }
+  .sritis-b { padding: 6px 18px 22px; }
+}
