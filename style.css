@@ -399,7 +399,7 @@ section { padding: 72px 0; }
 .darbai > li { border-left: 5px solid var(--teal); padding-left: 18px; display: grid; gap: 6px; }
 .darbas-t { font-weight: 800; font-size: 1.1em; line-height: 1.25; color: var(--navy); }
 .kada-eil { justify-self: start; background: var(--yellow); color: var(--navy); padding: 4px 12px; font-size: .94em; }
-.po-sriciu { margin-top: 32px; display: grid; gap: 12px; max-width: 68ch; }
+.sriciu-ivadas { margin: -20px 0 36px; display: grid; gap: 12px; max-width: 68ch; }
 .izanga { max-width: 72ch; }
 .kvietimas p { max-width: 62ch; margin-top: 18px; }
 .kvietimas blockquote { margin-top: 0; }
